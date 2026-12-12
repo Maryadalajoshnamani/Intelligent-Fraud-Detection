@@ -1,0 +1,48 @@
+
+# Generated test transaction files
+invalid_transactions.csv
+data/manual_test_transactions.csv
+data/test_transactions.csv
+
+# Intermediate processed datasets
+models/*.npz
+
+# Older unused model artifacts
+models/random_forest.pkl
+models/logistic_regression.pkl
+models/scaler.pkl
+models/feature_names.pkl
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.env
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# Screenshots - excluded as requested
+screenshots/
+
+# Generated reports and transaction outputs
+reports/*
+!reports/.gitkeep
+
+# Database files
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Dataset files - download separately
+data/creditcard.csv
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

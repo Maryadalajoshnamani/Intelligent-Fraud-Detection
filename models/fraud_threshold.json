@@ -1,0 +1,5 @@
+{
+    "threshold": 0.15,
+    "selection_rule": "Highest recall with validation precision >= 90%",
+    "minimum_validation_precision": 0.9
+}

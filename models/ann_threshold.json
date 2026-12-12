@@ -1,0 +1,8 @@
+{
+    "model": "Artificial Neural Network",
+    "threshold": 0.989772617816925,
+    "selection_rule": "Highest recall with validation precision >= 90%",
+    "validation_precision": 0.9122807017543859,
+    "validation_recall": 0.7323943661971831,
+    "validation_f1": 0.8124999999505981
+}
